@@ -20,10 +20,11 @@
     <header class="header-container">
       <div class="container container-header">
         <!-- Logo -->
-        <!-- <nav class="navigation-container">
+        <nav class="navigation-container">
           <a href="./index.html" class="logo-nav"
             >WEB<span class="logo-studio">Studio</span></a
           >
+
           <ul class="nav-links-list">
             <li class="nav-links-item">
               <a href="./index.html" class="nav-links current">Studio</a>
@@ -50,18 +51,101 @@
             </li>
           </ul>
         </address>
+        <button type="button" class="btn-header">
+          <svg class="" width="24" height="24">
+            <use href="./images/menu-btn.svg#icon-menu"></use>
+          </svg>
+        </button>
       </div>
-    </header> -->
+
+      <!-- MOB-MENU -->
+      <div class="mob-menu visually-hidden">
+        <button type="button" class="btn-header-close">
+          <svg class="x" width="8" height="8">
+            <use href="./images/menu-btn.svg#icon-close"></use>
+          </svg>
+        </button>
+        <nav class="mob-navigation-container">
+          <ul class="mob-nav-links-list">
+            <li class="mob-nav-links-item">
+              <a href="./index.html" class="mob-nav-links current">Studio</a>
+            </li>
+            <li class="mob-nav-links-item">
+              <a href="" class="mob-nav-links">Portfolio </a>
+            </li>
+            <li class="mob-nav-links-item">
+              <a href="" class="mob-nav-links">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+        <address class="mob-contacts">
+          <ul class="mob-contacts-container">
+            <li class="mob-contacts-list-item">
+              <a
+                href="mailto:info@devstudio.com"
+                class="mob-contacts-list current"
+                >info@devstudio.com</a
+              >
+            </li>
+            <li class="mob-contacts-list-item">
+              <a href="tel:+110001111111" class="mob-contacts-list"
+                >+11 (000) 111-11-11</a
+              >
+            </li>
+          </ul>
+        </address>
+        <ul class="mob-list-icon">
+          <li class="mob-list-item">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              class="mob-icon-link"
+            >
+              <svg class="mob-icon" width="16" height="16">
+                <use href="./images/icons.svg#icon-instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="mob-list-item">
+            <a href="https://x.com/" target="_blank" class="mob-icon-link">
+              <svg class="team-icon" width="16" height="16">
+                <use href="./images/icons.svg#icon-twitter"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="mob-list-item">
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              class="mob-icon-link"
+              ><svg class="mob-icon" width="16" height="16">
+                <use href="./images/icons.svg#icon-facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="mob-list-item">
+            <a
+              href="https://linkedin.com/"
+              target="_blank"
+              class="mob-icon-link"
+              ><svg class="mob-icon" width="16" height="16">
+                <use href="./images/icons.svg#icon-linkedin"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </header>
 
     <main>
       <!-- Hero -->
 
-      <!-- <section class="hero">
+      <section class="hero">
         <div class="container container-hero">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
           <button type="button" class="hero-button">Order Service</button>
         </div>
-      </section> -->
+      </section>
 
       <!-- Advantages -->
 
@@ -330,7 +414,7 @@
           <ul class="portfolio-list">
             <li class="portfolio-list-item">
               <div class="overlay">
-                <img src="./images/img5min.jpg" alt="bank" width="360" />
+                <img src="./images/img5min.jpg" alt="bank" width="288" />
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -344,7 +428,7 @@
             </li>
             <li class="portfolio-list-item">
               <div class="overlay">
-                <img src="./images/img4min.jpg" alt="cashless" width="360" />
+                <img src="./images/img4min.jpg" alt="cashless" width="288" />
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -359,7 +443,7 @@
             </li>
             <li class="portfolio-list-item">
               <div class="overlay">
-                <img src="./images/img3min.jpg" alt="laptop" width="360" />
+                <img src="./images/img3min.jpg" alt="laptop" width="288" />
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -373,7 +457,7 @@
             </li>
             <li class="portfolio-list-item">
               <div class="overlay">
-                <img src="./images/img2min.jpg" alt="taxi" width="360" />
+                <img src="./images/img2min.jpg" alt="taxi" width="288" />
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -388,7 +472,7 @@
             </li>
             <li class="portfolio-list-item">
               <div class="overlay">
-                <img src="./images/img1min.jpg" alt="phone" width="360" />
+                <img src="./images/img1min.jpg" alt="phone" width="288" />
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -403,7 +487,7 @@
             </li>
             <li class="portfolio-list-item">
               <div class="overlay">
-                <img src="./images/imgmin.jpg" alt="woman" width="360" />
+                <img src="./images/imgmin.jpg" alt="woman" width="288" />
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -424,7 +508,7 @@
     <footer class="footer">
       <div class="container-footer">
         <!-- Footer logo -->
-        <!-- <div class="container-logo">
+        <div class="container-logo">
           <a href="./index.html" class="logo-studio-footer"
             >Web<span class="logo-studio-span">Studio</span></a
           >
@@ -436,7 +520,7 @@
 
         <div class="footer-list-icon">
           <p class="footer-icon-text">Social media</p>
-          <ul class="footer-list-icon">
+          <ul class="footer-list-icons">
             <li class="footer-list-item">
               <a
                 href="https://www.instagram.com/"
@@ -498,10 +582,10 @@
           </form>
         </div>
       </div>
-    </footer> -->
+    </footer>
 
     <!-- Modal -->
-    <!-- <div class="modal-overlay">
+    <div class="modal-overlay">
       <div class="modal">
         <button type="button" class="modal-close">
           <svg class="close-icon" width="8" height="8">
@@ -576,12 +660,16 @@
             />
             <label for="user-privacy" class="label-privacy">
               <span class="privacy-text-box"
-                ><svg class="modal-check-icon" width="10" height="8">
+                ><svg class="modal-check-icon" width="16" height="16">
                   <use href="./images/modal-icons.svg#icon-check"></use>
                 </svg>
               </span>
-              I accept the terms and conditions of the
-              <a href="" class="privacy-a">Privacy Policy</a>
+              <span>
+                I accept the terms and conditions of the
+                <a href="" class="privacy-a" class="privacy-a"
+                  >Privacy Policy</a
+                >
+              </span>
             </label>
           </div>
           <button class="modal-btn btn-text" type="submit">
@@ -589,6 +677,6 @@
           </button>
         </form>
       </div>
-    </div> -->
+    </div>
   </body>
 </html>
