@@ -446,8 +446,13 @@
                     "
                     media="(min-width: 768px)"
                   />
-                  <source srcset=" ./images/mob/img5min.jpg 1x,
-                  ./images/mob/img5min-2x.jpg 2x " mediwidth: 767px)" />
+                  <source
+                    srcset="
+                      ./images/mob/img5min.jpg    1x,
+                      ./images/mob/img5min-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
                   <img
                     class="img-portfolio"
                     src="./images/img5min.jpg"
@@ -838,9 +843,7 @@
               </span>
               <span>
                 I accept the terms and conditions of the
-                <a href="" class="privacy-a" class="privacy-a"
-                  >Privacy Policy</a
-                >
+                <a href="" class="privacy-a">Privacy Policy</a>
               </span>
             </label>
           </div>
