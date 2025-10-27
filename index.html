@@ -60,80 +60,80 @@
 
       <!-- MOB-MENU -->
       <div class="mob-menu">
-        <button type="button" class="btn-header-close">
-          <svg class="x" width="8" height="8">
-            <use href="./images/menu-btn.svg#icon-close"></use>
-          </svg>
-        </button>
-        <nav class="mob-navigation-container">
-          <ul class="mob-nav-links-list">
-            <li class="mob-nav-links-item">
-              <a href="./index.html" class="mob-nav-links current">Studio</a>
-            </li>
-            <li class="mob-nav-links-item">
-              <a href="" class="mob-nav-links">Portfolio </a>
-            </li>
-            <li class="mob-nav-links-item">
-              <a href="" class="mob-nav-links">Contacts</a>
-            </li>
-          </ul>
-        </nav>
-        <address class="mob-contacts">
-          <ul class="mob-contacts-container">
-            <li class="mob-contacts-list-item">
+        <div class="container mob-menu-container">
+          <button type="button" class="btn-header-close">
+            <svg class="x" width="8" height="8">
+              <use href="./images/menu-btn.svg#icon-close"></use>
+            </svg>
+          </button>
+          <nav class="mob-navigation-container">
+            <ul class="mob-nav-links-list">
+              <li class="mob-nav-links-item">
+                <a href="./index.html" class="mob-nav-links current">Studio</a>
+              </li>
+              <li class="mob-nav-links-item">
+                <a href="" class="mob-nav-links">Portfolio </a>
+              </li>
+              <li class="mob-nav-links-item">
+                <a href="" class="mob-nav-links">Contacts</a>
+              </li>
+            </ul>
+          </nav>
+          <address class="mob-contacts">
+            <ul class="mob-contacts-container">
+              <li class="mob-contacts-list-item">
+                <a href="tel:+110001111111" class="mob-contacts-list current"
+                  >+11 (000) 111-11-11</a
+                >
+              </li>
+              <li class="mob-contacts-list-item">
+                <a href="mailto:info@devstudio.com" class="mob-contacts-list"
+                  >info@devstudio.com</a
+                >
+              </li>
+            </ul>
+          </address>
+          <ul class="mob-list-icon">
+            <li class="mob-list-item">
               <a
-                href="mailto:info@devstudio.com"
-                class="mob-contacts-list current"
-                >info@devstudio.com</a
+                href="https://www.instagram.com/"
+                target="_blank"
+                class="mob-icon-link"
               >
+                <svg class="mob-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-instagram"></use>
+                </svg>
+              </a>
             </li>
-            <li class="mob-contacts-list-item">
-              <a href="tel:+110001111111" class="mob-contacts-list"
-                >+11 (000) 111-11-11</a
-              >
+            <li class="mob-list-item">
+              <a href="https://x.com/" target="_blank" class="mob-icon-link">
+                <svg class="team-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-twitter"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="mob-list-item">
+              <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                class="mob-icon-link"
+                ><svg class="mob-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="mob-list-item">
+              <a
+                href="https://linkedin.com/"
+                target="_blank"
+                class="mob-icon-link"
+                ><svg class="mob-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-linkedin"></use>
+                </svg>
+              </a>
             </li>
           </ul>
-        </address>
-        <ul class="mob-list-icon">
-          <li class="mob-list-item">
-            <a
-              href="https://www.instagram.com/"
-              target="_blank"
-              class="mob-icon-link"
-            >
-              <svg class="mob-icon" width="16" height="16">
-                <use href="./images/icons.svg#icon-instagram"></use>
-              </svg>
-            </a>
-          </li>
-          <li class="mob-list-item">
-            <a href="https://x.com/" target="_blank" class="mob-icon-link">
-              <svg class="team-icon" width="16" height="16">
-                <use href="./images/icons.svg#icon-twitter"></use>
-              </svg>
-            </a>
-          </li>
-          <li class="mob-list-item">
-            <a
-              href="https://www.facebook.com/"
-              target="_blank"
-              class="mob-icon-link"
-              ><svg class="mob-icon" width="16" height="16">
-                <use href="./images/icons.svg#icon-facebook"></use>
-              </svg>
-            </a>
-          </li>
-          <li class="mob-list-item">
-            <a
-              href="https://linkedin.com/"
-              target="_blank"
-              class="mob-icon-link"
-              ><svg class="mob-icon" width="16" height="16">
-                <use href="./images/icons.svg#icon-linkedin"></use>
-              </svg>
-            </a>
-          </li>
-        </ul>
+        </div>
       </div>
     </header>
 
@@ -682,7 +682,7 @@
     </main>
 
     <footer class="footer">
-      <div class="container-footer">
+      <div class="container container-footer">
         <!-- Footer logo -->
 
         <div class="container-logo">
@@ -837,7 +837,7 @@
             />
             <label for="user-privacy" class="label-privacy">
               <span class="privacy-text-box"
-                ><svg class="modal-check-icon" width="16" height="16">
+                ><svg class="modal-check-icon" width="10" height="8">
                   <use href="./images/modal-icons.svg#icon-check"></use>
                 </svg>
               </span>
