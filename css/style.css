@@ -1000,6 +1000,7 @@ min-height: 623px;
     transform: translateY(-50%);
     fill: #2E2F42;
     transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    
     }   
     
 .label-input:focus,
@@ -1085,6 +1086,7 @@ margin-top: 8px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
     
     
 }
@@ -1294,19 +1296,20 @@ margin-top: 8px;
     align-items: baseline;
     flex-wrap: wrap;
     max-width: 768px;
-    padding-right: 108px;
+    
     padding-left: 108px;
+    
 
 }
 
 .footer-list-icon{
     flex-wrap: nowrap;
-    margin-top: 72px;
+    margin-bottom: 0;
 }
 
 .container-logo {
     margin-right: 24px;
-    
+    margin-bottom: 0;
     text-align: left;
 }
 
@@ -1356,6 +1359,7 @@ flex-direction: row;
 .modal-check-icon {
     width: 10px;
     height: 8px;
+    flex-shrink: 0;
 }
 
 .label-privacy {
@@ -1377,6 +1381,7 @@ flex-direction: row;
         padding-right: 15px;
         margin: 0 auto ;
         width: 100%;
+        
         
     }
         .nav-links-list {
@@ -1547,11 +1552,10 @@ background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
 
 .portfolio-list-item:hover {
     box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
-
 }
-.portfolio-list-item {
 
-.img-portfolio{
+
+.img-portfolio {
     width: 100%;
 }
 
@@ -1618,7 +1622,6 @@ background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
 
 
 
-
 .footer-icon-text {
     text-align: left;
 
@@ -1639,6 +1642,9 @@ background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
     text-align: left;
 
 }
+
+
+
 
 .form-email {
     display: flex;
@@ -1674,5 +1680,4 @@ background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
     align-items: baseline;        
 }
 
-}
 }
